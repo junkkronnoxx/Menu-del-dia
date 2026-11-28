@@ -1,0 +1,10 @@
+{
+  "fecha": "",
+  "precio": 95,
+  "tema": "delfines",
+  "sopas": ["Sopa de alubias", "Crema de apio"],
+  "acompanamientos": ["Pasta", "Ensalada"],
+  "fuertes": ["Encacahuatado con pollo", "Pierna a la Coca"],
+  "postre": ["Gelatina cremosa"],
+  "bebida": ["Agua del día"]
+}
