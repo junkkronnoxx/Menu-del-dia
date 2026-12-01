@@ -1,48 +1,17 @@
 <!doctype html>
-<html lang="es-MX" data-theme="delfines" class="espera-menu">
+<html lang="es-MX">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#081519">
-  <meta name="description" content="Consulta el menú de comida corrida de Biglietti dei Nonni en Chipilo, Puebla, y descarga su cartel ilustrado.">
-  <title>Menú del día · Biglietti dei Nonni</title>
-  <link rel="icon" href="./assets/emblema.svg" type="image/svg+xml"><link rel="stylesheet" href="./estilos.css">
-  <script src="./app.js?v=3" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La carta · Biglietti dei Nonni</title>
+  <link rel="canonical" href="./carta.html">
+  <script>
+    const carta = new URL("./carta.html", location.href);
+    carta.search = location.search;
+    carta.hash = location.hash;
+    location.replace(carta.href);
+  </script>
+  <meta http-equiv="refresh" content="0; url=./carta.html">
 </head>
-<body>
-<a class="skip" href="#platillos">Ir a los platillos</a>
-<header class="top"><div class="wrap navrow">
-  <a class="brand" href="#inicio" aria-label="Biglietti dei Nonni, inicio"><img src="./assets/emblema.svg" alt="" width="45" height="45"><span>Biglietti <em>dei Nonni</em></span></a>
-  <nav aria-label="Principal"><a class="on" href="#inicio">Menú del día</a><a href="#carteles">Carteles</a><a href="#ubicacion">Ubicación</a></nav>
-  <a class="btn outline" href="./carta.html">Ver la carta</a>
-</div></header>
-<main id="inicio" class="wrap">
-  <section class="hero" aria-labelledby="titulo">
-    <img id="hero-image" src="./assets/hero-delfines.webp" alt="" fetchpriority="high">
-    <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
-    <div class="hero-copy">
-      <div class="kicker"><span class="small-rule"></span>Comida corrida</div>
-      <h1 id="titulo">Menú del <em>día</em></h1>
-      <p>Comida corrida a partir de la 1:30 p. m.</p>
-      <div class="price"><strong id="hero-price">—</strong><div><b>MXN</b><span>por persona</span></div></div>
-      <div class="hero-actions"><a class="btn primary" href="#platillos"><i data-icon="utensils"></i>Ver platillos</a><button class="btn ghost" id="ver-cartel"><i data-icon="picture"></i>Ver cartel</button></div>
-    </div>
-  </section>
-  <div class="menu-layout">
-    <section id="platillos" aria-labelledby="menu-heading">
-      <div class="kicker section-kicker"><i data-icon="spark"></i>Comida corrida</div>
-      <div class="heading-line"><h2 id="menu-heading">Los platillos de hoy</h2></div>
-      <p class="intro">Elige una sopa, un acompañamiento y un plato fuerte.</p>
-      <p class="date-note" id="menu-date"></p><p id="menu-error" role="status">Consultando el menú publicado…</p>
-      <div class="course-grid" id="courses"></div>
-    </section>
-    <section class="poster-panel" id="carteles" aria-labelledby="poster-heading"><div class="poster-title"><div><div class="kicker section-kicker"><i data-icon="spark"></i>Para compartir</div><h2 id="poster-heading">Cartel del día</h2></div><i class="poster-flower" data-icon="ornament"></i></div>
-      <button class="poster-thumb" id="poster-open" aria-label="Ampliar cartel del menú"><canvas id="poster" width="1080" height="1350" role="img" aria-label="Cartel ilustrado con el menú y el precio que se muestran en esta página"></canvas><span class="expand"><i data-icon="expand"></i></span></button>
-      <button class="btn outline wide js-download"><i data-icon="download"></i>Descargar cartel PNG</button>
-    </section>
-  </div>
-  <section class="location" id="ubicacion"><div class="loc-title"><span class="icon-circle"><i data-icon="pin"></i></span><div><h2>Visítanos en Chipilo</h2><p>Avenida Reforma 304 B-1, Chipilo, Puebla</p></div></div><div class="location-links"><a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=Biglietti+dei+Nonni+Avenida+Reforma+304+B-1+Chipilo+Puebla" target="_blank" rel="noopener">Ver mapa <i data-icon="map"></i></a><a class="contact" href="tel:+522217189161"><i data-icon="phone"></i>221 718 9161</a></div></section>
-</main>
-<footer class="wrap"><span>Biglietti <em>dei Nonni</em></span><a href="https://www.instagram.com/biglietti_12/" target="_blank" rel="noopener"><i data-icon="instagram"></i>@biglietti_12</a></footer>
-<dialog id="lightbox"><div class="dialog-bar"><h2>Cartel del día</h2><button class="round" data-close aria-label="Cerrar cartel"><i data-icon="x"></i></button></div><div id="large-art"></div><div class="dialog-actions"><button class="btn primary wide js-download"><i data-icon="download"></i>Descargar PNG</button></div></dialog>
-<div id="notice" role="status"></div>
-</body></html>
+<body><a href="./carta.html">Abrir la carta de Biglietti dei Nonni</a></body>
+</html>

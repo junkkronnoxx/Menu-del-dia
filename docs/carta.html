@@ -7,11 +7,10 @@
   <link rel="icon" href="./assets/emblema.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./estilos.css"><link rel="stylesheet" href="./carta.css">
 </head>
-<body class="a-la-carta">
+<body class="a-la-carta" id="inicio">
 <a class="skip" href="#desayunos">Ir a los platillos</a>
 <header class="top"><div class="wrap navrow">
-  <a class="brand" href="./index.html" aria-label="Biglietti dei Nonni, menú del día"><img src="./assets/emblema.svg" alt="" width="45" height="45"><span>Biglietti <em>dei Nonni</em></span></a>
-  <a class="btn outline" href="./index.html">Menú del día</a>
+  <a class="brand" href="#inicio" aria-label="Biglietti dei Nonni, inicio de la carta"><img src="./assets/emblema.svg" alt="" width="45" height="45"><span>Biglietti <em>dei Nonni</em></span></a>
 </div></header>
 <main class="carta-paper">
   <div class="wrap carta-cover">
@@ -37,15 +36,24 @@
         <ul>
           <li><div class="dish"><strong>Huevos revueltos</strong><span>$80</span></div><p>Dos huevos con jamón, tocino, chorizo o salchicha.</p></li>
           <li><div class="dish"><strong>Huevos estrellados</strong><span>$80</span></div><p>Con frijoles y dos tiras de tocino.</p></li>
-          <li><div class="dish"><strong>Huevos chipileños</strong><span>$85</span></div><p>Con crema, queso panela y frijoles.</p></li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/huevos-chipilenos.webp" aria-label="Ampliar foto: Huevos chipileños"><img src="./assets/carta/huevos-chipilenos.webp" loading="lazy" decoding="async" alt="Huevos chipileños con queso, aguacate y frijoles"></a>
+            <div><div class="dish"><strong>Huevos chipileños</strong><span>$85</span></div><p>Con crema, queso panela y frijoles.</p></div>
+          </li>
           <li><div class="dish"><strong>Huevos a la mexicana</strong><span>$80</span></div><p>Con jitomate, cebolla, ajo, chiles serranos y frijoles.</p></li>
           <li><div class="dish"><strong>Huevos rancheros</strong><span>$80</span></div><p>Con dos tortillas, salsa y frijoles.</p></li>
           <li><div class="dish"><strong>Huevos al albañil</strong><span>$90</span></div><p>Con salsa verde, crema, queso añejo y frijoles.</p></li>
           <li><div class="dish"><strong>Huevos divorciados</strong><span>$80</span></div><p>Con dos tortillas, salsa verde, salsa roja y frijoles.</p></li>
           <li><div class="dish"><strong>Huevos tirados</strong><span>$70</span></div><p>Con frijoles, crema y queso panela.</p></li>
           <li><div class="dish"><strong>Huevos norteños</strong><span>$100</span></div><p>Revueltos, bañados en salsa roja, con frijoles y dos tiras de tocino.</p></li>
-          <li><div class="dish"><strong>Huevos venecianos</strong><span>$114</span></div><p>Con pan brioche, arúgula, jitomate, queso panela, aguacate y tocino.</p></li>
-          <li><div class="dish"><strong>Huevos turcos</strong><span>$145</span></div><p>Con cebolla morada, pimientos, jitomate, mezcla de quesos y sazonadores.</p></li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/huevos-venecianos.webp" aria-label="Ampliar foto: Huevos venecianos"><img src="./assets/carta/huevos-venecianos.webp" loading="lazy" decoding="async" alt="Huevos venecianos con tocino sobre pan"></a>
+            <div><div class="dish"><strong>Huevos venecianos</strong><span>$114</span></div><p>Con pan brioche, arúgula, jitomate, queso panela, aguacate y tocino.</p></div>
+          </li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/huevos-turcos.webp" aria-label="Ampliar foto: Huevos turcos"><img src="./assets/carta/huevos-turcos.webp" loading="lazy" decoding="async" alt="Huevos turcos con pimientos y jitomate"></a>
+            <div><div class="dish"><strong>Huevos turcos</strong><span>$145</span></div><p>Con cebolla morada, pimientos, jitomate, mezcla de quesos y sazonadores.</p></div>
+          </li>
           <li><div class="dish"><strong>Rabo de mestiza</strong><span>$100</span></div><p>Con salsa roja, rajas de poblano y queso.</p></li>
         </ul>
         <p class="menu-note">Cada platillo de esta sección lleva dos huevos.</p>
@@ -56,6 +64,7 @@
         <h3>Especialidades</h3>
         <ul>
           <li><div class="dish"><strong>Moscú</strong><span>$110</span></div><p>Dos huevos con espinacas, champiñones y leche evaporada.</p></li>
+          <li><div class="dish"><strong>Huevos encobijados</strong><span>$80</span></div></li>
           <li><div class="dish"><strong>Romanos</strong><span>$100</span></div><p>Dos huevos con salsa roja, queso manchego y tocino.</p></li>
           <li><div class="dish"><strong>Biglietti</strong><span>$120</span></div><p>Dos huevos con jitomate, ajo, cebolla, serrano, arroz y queso manchego.</p></li>
         </ul>
@@ -73,6 +82,7 @@
         <h3>Enchiladas y chilaquiles</h3>
         <ul>
           <li><div class="dish"><strong>Enchiladas</strong><span>$115</span></div><p>Tres piezas, verdes, rojas o bandera, rellenas de pollo, huevo o queso.</p></li>
+          <li><div class="dish"><strong>Enchiladas suizas</strong><span>$125</span></div></li>
           <li><div class="dish"><strong>Enmoladas</strong><span>$115</span></div><p>Tres piezas rellenas de pollo, huevo o queso.</p></li>
           <li><div class="dish"><strong>Enfrijoladas</strong><span>$120</span></div><p>Tres piezas rellenas de pollo, huevo o queso.</p></li>
           <li><div class="dish"><strong>Chilaquiles con pollo, huevo o bistec de cerdo</strong><span>$115</span></div><p>Verdes, rojos o bandera.</p></li>
@@ -130,9 +140,18 @@
       <div class="list-block">
         <h3>Paquetes</h3>
         <ul>
-          <li><div class="dish"><strong>Chipileño</strong><span>$150</span></div><p>Plato de fruta, jugo de naranja o zanahoria, huevos al gusto, café y pan.</p></li>
-          <li><div class="dish"><strong>Estudiantil</strong><span>$220</span></div><p>Plato de fruta, jugo de naranja o zanahoria, molletes tradicionales, licuado y pan.</p></li>
-          <li><div class="dish"><strong>Mexicano</strong><span>$200</span></div><p>Plato de fruta, jugo de naranja o zanahoria, enchiladas, enmoladas, chilaquiles o enfrijoladas, café y pan.</p></li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/paquete-chipileno.webp" aria-label="Ampliar foto: Chipileño" data-encuadre="paquete"><img src="./assets/carta/paquete-chipileno.webp" loading="lazy" decoding="async" alt="Paquete Chipileño con huevos, fruta, jugo, café y pan"></a>
+            <div><div class="dish"><strong>Chipileño</strong><span>$150</span></div><p>Plato de fruta fresca, jugo de naranja o zanahoria, huevos al gusto, café y pan.</p></div>
+          </li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/paquete-estudiantil.webp" aria-label="Ampliar foto: Estudiantil" data-encuadre="paquete"><img src="./assets/carta/paquete-estudiantil.webp" loading="lazy" decoding="async" alt="Paquete Estudiantil con molletes, fruta, licuado y jugo"></a>
+            <div><div class="dish"><strong>Estudiantil</strong><span>$220</span></div><p>Plato de fruta fresca, jugo de naranja o zanahoria, molletes tradicionales, licuado y pan.</p></div>
+          </li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/paquete-mexicano.webp" aria-label="Ampliar foto: Mexicano" data-encuadre="paquete"><img src="./assets/carta/paquete-mexicano.webp" loading="lazy" decoding="async" alt="Paquete Mexicano con enchiladas, chilaquiles, fruta y café"></a>
+            <div><div class="dish"><strong>Mexicano</strong><span>$200</span></div><p>Plato de fruta fresca, jugo de naranja o zanahoria, enchiladas, enmoladas, chilaquiles o enfrijoladas a elegir, café y pan.</p><p>Disponible de 8:00 a 12:00.</p></div>
+          </li>
         </ul>
       </div>
     </div>
@@ -175,11 +194,17 @@
         <ul>
           <li><div class="dish"><strong>Clásica</strong><span>$70</span></div><p>Lechuga, jitomate, cebolla, pepino, aceite de oliva y orégano.</p></li>
           <li><div class="dish"><strong>Biglietti</strong><span>$75</span></div><p>Mezcla de lechugas, jitomate, pepino, aceitunas, cacahuate, pepita, aguacate, ajonjolí, cebolla morada y aderezo de mostaza.</p></li>
-          <li><div class="dish"><strong>Blancanieves</strong><span>$80</span></div><p>Mezcla de lechugas, manzana roja, nuez, arándano, frambuesa y aderezo ranch.</p></li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/ensalada-blancanieves.webp" aria-label="Ampliar foto: Blancanieves"><img src="./assets/carta/ensalada-blancanieves.webp" loading="lazy" decoding="async" alt="Ensalada Blancanieves con manzana, nuez y frambuesas"></a>
+            <div><div class="dish"><strong>Blancanieves</strong><span>$80</span></div><p>Mezcla de lechugas, manzana roja, nuez, arándano, frambuesa y aderezo ranch.</p></div>
+          </li>
           <li><div class="dish"><strong>Capresse</strong><span>$80</span></div><p>Tomate bola, queso fresco, albahaca y balsámica.</p></li>
           <li><div class="dish"><strong>Española</strong><span>$80</span></div><p>Espinacas, tocino, zarzamoras, aceitunas y balsámico.</p></li>
           <li><div class="dish"><strong>César</strong><span>$75</span></div><p>Pollo frito, crutones, lechuga y aderezo césar.</p></li>
-          <li><div class="dish"><strong>Stella</strong><span>$90</span></div><p>Mezcla de lechugas, manzana roja y amarilla, carambola, frutos rojos, kiwi, uvas, queso fresco y aderezo de jamaica.</p></li>
+          <li class="illustrated-dish">
+            <a class="menu-photo" href="./assets/carta/ensalada-stella.webp" aria-label="Ampliar foto: Stella"><img src="./assets/carta/ensalada-stella.webp" loading="lazy" decoding="async" alt="Ensalada Stella con kiwi, carambola y queso fresco"></a>
+            <div><div class="dish"><strong>Stella</strong><span>$90</span></div><p>Mezcla de lechugas, manzana roja y amarilla, carambola, frutos rojos, kiwi, uvas, queso fresco y aderezo de jamaica.</p></div>
+          </li>
         </ul>
       </div>
       <div class="list-block">
@@ -193,7 +218,10 @@
       </div>
     </div>
   </div>
-  <aside class="daily-note"><div><h3>Paquete de comida del día</h3><p>Precio en la carta impresa · $95</p></div><a class="card-button" href="./index.html#platillos">Ver el menú de hoy</a></aside>
+  <aside class="daily-note">
+    <a class="menu-photo" href="./assets/carta/paquete-de-comida.webp" aria-label="Ampliar foto: Paquete de comida del día" data-encuadre="paquete"><img src="./assets/carta/paquete-de-comida.webp" loading="lazy" decoding="async" alt="Cartel del paquete de comida del día"></a>
+    <div><h3>Paquete de comida del día · $95</h3><p>Para elegir hay dos sopas, dos o tres acompañamientos y dos platos fuertes. El paquete incluye postre y agua.</p></div>
+  </aside>
 </section>
 <section class="menu-section" id="bebidas" aria-labelledby="title-bebidas">
   <div class="section-heading"><h2 id="title-bebidas">Bebidas</h2><a class="paper-link" href="./assets/carta/bebidas.webp" target="_blank" rel="noopener" aria-label="Ver carta impresa de Bebidas en otra pestaña">Ver carta impresa</a></div>
@@ -204,6 +232,7 @@
         <ul>
           <li><div class="dish"><strong>Refrescos</strong><span>$35</span></div></li>
           <li><div class="dish"><strong>Cervezas</strong><span>$40</span></div></li>
+          <li><div class="dish"><strong>Coke-lemon</strong><span>$50</span></div></li>
           <li><div class="dish"><strong>Jugos embotellados</strong><span>$35</span></div></li>
           <li><div class="dish"><strong>Botella de agua</strong><span>$20</span></div></li>
         </ul>
@@ -247,6 +276,16 @@
         </ul>
       </div>
       <div class="list-block">
+        <h3>Café DOLCE</h3>
+        <ul>
+          <li><div class="dish"><strong>Chocochino</strong><span>$50</span></div></li>
+          <li><div class="dish"><strong>Latte macchiato</strong><span>$50</span></div></li>
+          <li><div class="dish"><strong>Capuchino</strong><span>$50</span></div></li>
+          <li><div class="dish"><strong>Café con leche</strong><span>$50</span></div></li>
+          <li><div class="dish"><strong>Americano</strong><span>$50</span></div></li>
+        </ul>
+      </div>
+      <div class="list-block">
         <h3>Té</h3>
         <ul>
           <li><div class="dish"><strong>Manzana-canela</strong><span>$35</span></div></li>
@@ -283,5 +322,5 @@
     <div class="address-card"><img loading="lazy" src="./assets/carta/fachada.webp" width="408" height="306" alt="Fachada de Biglietti dei Nonni en Chipilo"><div><h2>Biglietti <em>dei Nonni</em></h2><p>Avenida Reforma 304 B-1<br>Chipilo, Puebla</p><a href="tel:+522217189161">221 718 9161</a></div></div>
   </section>
 </main>
-<footer class="wrap"><span>Biglietti <em>dei Nonni</em></span><a class="btn outline" href="./index.html">Volver al menú del día</a></footer>
+<footer class="wrap"><span>Biglietti <em>dei Nonni</em></span></footer>
 </body></html>
