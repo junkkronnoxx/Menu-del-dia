@@ -1,0 +1,115 @@
+.a-la-carta {
+  --paper: #fbf7ec;
+  --paper-ink: #283832;
+  --paper-muted: #526056;
+  --rule: #d6ccb7;
+  --terracotta: #8a4236;
+}
+.carta-paper {
+  color-scheme: light;
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+.carta-paper a:focus-visible { outline-color: var(--terracotta); }
+.carta-cover {
+  display: grid;
+  grid-template-columns: minmax(240px, .9fr) minmax(300px, 1.1fr);
+  align-items: center;
+  gap: clamp(22px, 5vw, 80px);
+  padding-block: clamp(35px, 5vw, 70px);
+  border-bottom: 4px double #9e8d70;
+}
+.cover-place {
+  color: var(--terracotta);
+  font-size: .85rem;
+  font-weight: 650;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cover-place::before { content: ""; width: 30px; height: 1px; background: currentColor; }
+.cover-type h1 {
+  margin: .12em 0 .18em;
+  font-size: clamp(4.4rem, 8vw, 7.7rem);
+  line-height: 1;
+  letter-spacing: -.065em;
+}
+.cover-type h1 em, .address-card h2 em { color: var(--terracotta); }
+.cover-text { max-width: 36ch; color: var(--paper-muted); font-size: 1.1rem; line-height: 1.55; }
+.cover-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, .9vw, 14px); align-items: center; }
+.cover-photos img { display: block; width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; border: 4px solid #fffdf7; outline: 1px solid #c9bfad; box-shadow: 0 3px 7px #44271317; }
+.cover-photos img:nth-child(2) { transform: translateY(-7%); }
+.carta-layout { display: grid; grid-template-columns: minmax(150px, .48fr) minmax(0, 2.4fr); gap: clamp(28px, 5vw, 76px); align-items: start; }
+.section-nav { position: sticky; top: 10px; padding: 32px 0 18px; display: grid; gap: 3px; }
+.section-nav h2 { color: var(--terracotta); margin: 0 0 12px; font-size: 1rem; font-family: var(--sans); font-weight: 650; letter-spacing: 0; }
+.section-nav a { width: fit-content; font-size: 1rem; padding: 7px 0; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; }
+.section-nav a:hover, .section-nav a:focus-visible { color: var(--terracotta); text-decoration-color: currentColor; }
+.section-nav p { color: var(--paper-muted); font-size: .85rem; line-height: 1.45; margin-top: 17px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.menu-section { scroll-margin-top: 18px; padding: clamp(28px, 4vw, 52px) 0; border-bottom: 1px solid #b5a58b; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 24px; }
+.section-heading h2 { font-size: clamp(2.35rem, 4.4vw, 4rem); letter-spacing: -.055em; line-height: 1; }
+.paper-link, .address-card a { font-size: .9rem; color: var(--terracotta); text-decoration: underline; text-underline-offset: 4px; }
+.menu-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(24px, 3.5vw, 56px); }
+.menu-column { min-width: 0; }
+.list-block + .list-block { margin-top: 24px; }
+.list-block h3 { font-family: var(--serif); border-top: 1px solid #9e8d70; padding: 11px 0 5px; color: var(--terracotta); font-size: 1.55rem; letter-spacing: -.025em; }
+.list-block ul { list-style: none; padding: 0; margin: 0; }
+.list-block li { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.illustrated-dish {
+  display: grid;
+  grid-template-columns: clamp(64px, 7.4vw, 100px) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+.menu-photo {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #bdaa8b;
+  border-radius: 4px;
+  background: #ede7d8;
+  cursor: zoom-in;
+}
+.menu-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.menu-photo[data-encuadre] img { object-position: center 39%; }
+.menu-photo:hover, .menu-photo:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; }
+.dish { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; line-height: 1.35; }
+.dish strong { font-family: var(--sans); font-weight: 650; }
+.dish span { flex-shrink: 0; font-variant-numeric: tabular-nums; color: #4c4637; }
+.list-block li p, .menu-note, .daily-note p { font-size: .95rem; line-height: 1.47; color: var(--paper-muted); margin-top: .25em; }
+.list-block p.menu-note { margin-top: .7em; font-size: .9rem; font-style: italic; }
+.daily-note { margin-top: 24px; padding: 16px 18px; background: #ede7d8; border-left: 3px solid #a56d4d; display: grid; grid-template-columns: clamp(74px, 12vw, 150px) minmax(0, 1fr); align-items: center; gap: 16px; }
+.daily-note h3 { font-size: 1.5rem; }
+.restaurant-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px,3vw,40px); padding-block: 35px; align-items: center; }
+.gallery-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.gallery-strip img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.address-card { display: flex; gap: 16px; align-items: center; }
+.address-card img { width: 42%; max-width: 190px; height: auto; }
+.address-card h2 { font-size: clamp(1.6rem,2.3vw,2rem); letter-spacing: -.045em; }
+.address-card p { color: var(--paper-muted); font-size: .95rem; line-height: 1.5; margin: 7px 0; }
+@media (max-width: 860px) {
+  .carta-layout { display: block; }
+  .section-nav { z-index: 2; top: 0; background: var(--paper); border-bottom: 1px solid var(--rule); grid-template-columns: repeat(4,auto); justify-content: start; gap: 0 clamp(16px,4vw,46px); padding: 10px 0; }
+  .section-nav h2 { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .section-nav p { grid-column: 1/-1; width: fit-content; border: 0; margin: 0; padding: 0; font-size: .82rem; }
+  .menu-section { scroll-margin-top: 76px; }
+}
+@media (max-width: 620px) {
+  .carta-cover { grid-template-columns: 1fr; gap: 22px; padding-block: 26px 19px; }
+  .cover-type h1 { font-size: clamp(4rem, 15vw, 5.5rem); }
+  .cover-text { font-size: 1rem; max-width: 38ch; }
+  .cover-photos { gap: 7px; }
+  .cover-photos img { aspect-ratio: 1.25; border-width: 2px; }
+  .cover-photos img:nth-child(2) { transform: none; }
+  .section-nav { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 7px; }
+  .section-nav a { font-size: .9rem; padding: 6px 0; }
+  .menu-columns, .restaurant-gallery { grid-template-columns: 1fr; }
+  .section-heading { margin-bottom: 16px; }
+  .list-block li { padding-block: 9px; }
+  .address-card img { max-width: 145px; }
+}
+@media (max-width: 360px) {
+  .section-nav a { font-size: .84rem; }
+}
