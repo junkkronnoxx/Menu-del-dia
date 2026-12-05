@@ -21,6 +21,21 @@
       <img src="./assets/carta/fruta.webp" alt="Plato de fruta con kiwi y piña" width="215" height="280">
     </div>
   </div>
+  <section class="wrap daily-menu-feature" aria-labelledby="daily-menu-title">
+    <div>
+      <p class="daily-menu-kicker">También tenemos</p>
+      <h2 id="daily-menu-title">Menú del día</h2>
+      <p>Consulta las opciones de comida corrida y el precio del día.</p>
+    </div>
+    <button class="daily-menu-button" type="button" id="open-daily-menu">Ver menú del día <span aria-hidden="true">↗</span></button>
+  </section>
+  <dialog class="daily-menu-dialog" id="daily-menu-dialog" aria-labelledby="daily-menu-dialog-title">
+    <div class="daily-menu-dialog-bar">
+      <h2 id="daily-menu-dialog-title">Menú del día</h2>
+      <button class="daily-menu-close" type="button" id="close-daily-menu" aria-label="Cerrar menú">×</button>
+    </div>
+    <img src="./assets/menu-del-dia.png" alt="Menú del día de Biglietti dei Nonni: sopas, pasta a la poblana, ensalada, carne a la mexicana, pollo a la oriental, chiles rellenos de picadillo, gelatinas y agua del día. Precio: 95 pesos.">
+  </dialog>
   <div class="wrap carta-layout">
     <nav class="section-nav" aria-label="Secciones de la carta"><h2>En la carta</h2>
       <a href="#desayunos">Desayunos</a><a href="#tortas-paquetes">Tortas y paquetes</a><a href="#comidas">Comidas</a><a href="#bebidas">Bebidas</a>
@@ -323,4 +338,17 @@
   </section>
 </main>
 <footer class="wrap"><span>Biglietti <em>dei Nonni</em></span></footer>
+<script>
+  (() => {
+    const dialog = document.getElementById("daily-menu-dialog");
+    document.getElementById("open-daily-menu").addEventListener("click", () => dialog.showModal());
+    document.getElementById("close-daily-menu").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => {
+      if (event.target === dialog) {
+        const rect = dialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+      }
+    });
+  })();
+</script>
 </body></html>
