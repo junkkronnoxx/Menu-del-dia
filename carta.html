@@ -11,10 +11,11 @@
 <a class="skip" href="#desayunos">Ir a los platillos</a>
 <header class="top"><div class="wrap navrow">
   <a class="brand" href="#inicio" aria-label="Biglietti dei Nonni, inicio de la carta"><img src="./assets/emblema.svg" alt="" width="45" height="45"><span>Biglietti <em>dei Nonni</em></span></a>
+  <a class="edit outline" href="./assets/carta/menu-del-dia.webp" target="_blank" rel="noopener" data-menu-dia>Menú del día</a>
 </div></header>
 <main class="carta-paper">
   <div class="wrap carta-cover">
-    <div class="cover-type"><p class="cover-place">Chipilo, Puebla</p><h1>La <em>carta</em></h1><p class="cover-text">De los huevos chipileños a los ravioles en salsa de quesos.</p></div>
+    <div class="cover-type"><p class="cover-place">Chipilo, Puebla</p><h1>La <em>carta</em></h1><p class="cover-text">De los huevos chipileños a los ravioles en salsa de quesos.</p><a class="menu-dia-btn" href="./assets/carta/menu-del-dia.webp" target="_blank" rel="noopener" data-menu-dia>Ver el menú del día · $95</a></div>
     <div class="cover-photos">
       <img src="./assets/carta/chilaquiles.webp" alt="Chilaquiles con cebolla y queso" width="215" height="280">
       <img src="./assets/carta/salmon.webp" alt="Plato de salmón con ensalada y pasta" width="215" height="280">
@@ -36,7 +37,6 @@
         <ul>
           <li><div class="dish"><strong>Huevos revueltos</strong><span>$80</span></div><p>Dos huevos con jamón, tocino, chorizo o salchicha.</p></li>
           <li><div class="dish"><strong>Huevos estrellados</strong><span>$80</span></div><p>Con frijoles y dos tiras de tocino.</p></li>
-          <li><div class="dish"><strong>Huevos encobijados</strong><span>$80</span></div></li>
           <li class="illustrated-dish">
             <a class="menu-photo" href="./assets/carta/huevos-chipilenos.webp" aria-label="Ampliar foto: Huevos chipileños"><img src="./assets/carta/huevos-chipilenos.webp" loading="lazy" decoding="async" alt="Huevos chipileños con queso, aguacate y frijoles"></a>
             <div><div class="dish"><strong>Huevos chipileños</strong><span>$85</span></div><p>Con crema, queso panela y frijoles.</p></div>
@@ -65,6 +65,7 @@
         <h3>Especialidades</h3>
         <ul>
           <li><div class="dish"><strong>Moscú</strong><span>$110</span></div><p>Dos huevos con espinacas, champiñones y leche evaporada.</p></li>
+          <li><div class="dish"><strong>Huevos encobijados</strong><span>$80</span></div></li>
           <li><div class="dish"><strong>Romanos</strong><span>$100</span></div><p>Dos huevos con salsa roja, queso manchego y tocino.</p></li>
           <li><div class="dish"><strong>Biglietti</strong><span>$120</span></div><p>Dos huevos con jitomate, ajo, cebolla, serrano, arroz y queso manchego.</p></li>
         </ul>
@@ -323,4 +324,20 @@
   </section>
 </main>
 <footer class="wrap"><span>Biglietti <em>dei Nonni</em></span></footer>
+<dialog id="menu-dia" aria-labelledby="menu-dia-titulo">
+  <div class="dialog-bar"><h2 id="menu-dia-titulo">Menú del día</h2><button class="round" type="button" data-cerrar aria-label="Cerrar el menú del día">✕</button></div>
+  <div class="menu-dia-img"><img src="./assets/carta/menu-del-dia.webp" loading="lazy" decoding="async" width="718" height="1599" alt="Menú de hoy de Biglietti dei Nonni: crema de zanahoria, sopa de papa, sopa casera, pasta a la poblana, ensalada, carne a la mexicana, pollo a la oriental, chiles rellenos de picadillo, gelatinas y agua del día. $95. Comida a partir de la 1:30 pm."></div>
+  <div class="dialog-actions menu-dia-pie"><a href="./assets/carta/menu-del-dia.webp" target="_blank" rel="noopener">Abrir imagen completa</a></div>
+</dialog>
+<script>
+(function () {
+  var d = document.getElementById("menu-dia");
+  if (!d || typeof d.showModal !== "function") return;
+  document.querySelectorAll("[data-menu-dia]").forEach(function (b) {
+    b.addEventListener("click", function (e) { e.preventDefault(); d.showModal(); });
+  });
+  d.querySelector("[data-cerrar]").addEventListener("click", function () { d.close(); });
+  d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+})();
+</script>
 </body></html>
