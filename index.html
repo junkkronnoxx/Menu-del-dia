@@ -319,9 +319,16 @@
 </main>
 <dialog id="menu-dia" aria-labelledby="menu-dia-titulo">
   <div class="dialog-bar"><h2 id="menu-dia-titulo">Menú del día</h2><button class="round" type="button" data-cerrar aria-label="Cerrar el menú del día">✕</button></div>
-  <div class="menu-dia-img"><img src="./assets/carta/menu-del-dia.webp" loading="lazy" decoding="async" width="1024" height="1536" alt="Menú del día de Biglietti dei Nonni: sopa casera o crema de verduras; pasta poblana o ensalada; bistec relleno o manjar de pollo; gelatina y agua del día. $95. Comida a partir de la 1:30 pm."></div>
+  <div class="menu-dia-img"><img src="./assets/carta/menu-del-dia.webp" loading="lazy" decoding="async" width="1024" height="1536" alt="Menú del día de Biglietti dei Nonni"></div>
   <div class="dialog-actions menu-dia-pie"><a href="./assets/carta/menu-del-dia.webp" target="_blank" rel="noopener">Abrir imagen completa</a></div>
 </dialog>
+<script>
+(function () {
+  var v = Math.floor(Date.now() / 120000);
+  document.querySelectorAll('img[src*="menu-del-dia.webp"]').forEach(function (i) { i.src = i.getAttribute("src").split("?")[0] + "?v=" + v; });
+  document.querySelectorAll('a[href*="menu-del-dia.webp"]').forEach(function (a) { a.href = a.getAttribute("href").split("?")[0] + "?v=" + v; });
+})();
+</script>
 <script>
 (function () {
   var d = document.getElementById("menu-dia");
