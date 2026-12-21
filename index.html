@@ -226,7 +226,7 @@
     </div>
   </div>
   <aside class="daily-note">
-    <a class="menu-photo" href="./assets/carta/menu-del-dia.mp4" aria-label="Ver el video del menú del día" data-menu-dia><video src="./assets/carta/menu-del-dia.mp4" poster="./assets/carta/menu-del-dia-poster.webp" width="566" height="850" autoplay muted loop playsinline preload="metadata" aria-label="Video del menú del día de Biglietti dei Nonni"></video></a>
+    <a class="menu-photo" href="./assets/carta/menu-del-dia.mp4" aria-label="Ver el video del menú del día" data-menu-dia><video src="./assets/carta/menu-del-dia.mp4" width="478" height="850" autoplay muted loop playsinline preload="metadata" aria-label="Video del menú del día de Biglietti dei Nonni"></video></a>
     <div><h3>Paquete de comida del día · $95</h3><p>Dos sopas, dos guarniciones y dos platillos fuertes a elegir. Incluye postre y agua del día.</p><a class="menu-dia-btn" href="./assets/carta/menu-del-dia.mp4" data-menu-dia>Ver el menú del día</a></div>
   </aside>
 </section>
@@ -325,16 +325,14 @@
 </main>
 <dialog id="menu-dia" aria-labelledby="menu-dia-titulo">
   <div class="dialog-bar"><h2 id="menu-dia-titulo">Menú del día</h2><button class="round" type="button" data-cerrar aria-label="Cerrar el menú del día">✕</button></div>
-  <div class="menu-dia-img"><video src="./assets/carta/menu-del-dia.mp4" poster="./assets/carta/menu-del-dia-poster.webp" width="566" height="850" controls playsinline preload="none" aria-label="Video del menú del día de Biglietti dei Nonni"></video><img src="./assets/carta/menu-del-dia.webp" loading="lazy" decoding="async" width="1024" height="1536" alt="Menú del día de Biglietti dei Nonni: sopa minestrone, sopa de calabacitas y papa, arroz, ensalada, manjar de pollo, bistec ranchero, flan y agua del día. $95, comida a partir de la 1:30 pm."></div>
-  <div class="dialog-actions menu-dia-pie"><a href="./assets/carta/menu-del-dia.mp4" target="_blank" rel="noopener">Abrir video completo</a><a href="./assets/carta/menu-del-dia.webp" target="_blank" rel="noopener">Abrir imagen completa</a></div>
+  <div class="menu-dia-img"><video src="./assets/carta/menu-del-dia.mp4" width="478" height="850" controls playsinline preload="metadata" aria-label="Video del menú del día de Biglietti dei Nonni"></video></div>
+  <div class="dialog-actions menu-dia-pie"><a href="./assets/carta/menu-del-dia.mp4" target="_blank" rel="noopener">Abrir video completo</a></div>
 </dialog>
 <script>
 (function () {
   var v = Math.floor(Date.now() / 120000);
   document.querySelectorAll('video[src*="menu-del-dia.mp4"]').forEach(function (i) { i.src = i.getAttribute("src").split("?")[0] + "?v=" + v; });
   document.querySelectorAll('a[href*="menu-del-dia.mp4"]').forEach(function (a) { a.href = a.getAttribute("href").split("?")[0] + "?v=" + v; });
-  document.querySelectorAll('img[src*="menu-del-dia.webp"]').forEach(function (i) { i.src = i.getAttribute("src").split("?")[0] + "?v=" + v; });
-  document.querySelectorAll('a[href*="menu-del-dia.webp"]').forEach(function (a) { a.href = a.getAttribute("href").split("?")[0] + "?v=" + v; });
 })();
 </script>
 <script>
